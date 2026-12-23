@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toegangsvoorwaarden — ProDeoAdvocaat.com</title>
+  <meta name="description" content="Voorwaarden voor de juridische eerstelijns- en tweedelijnsbijstand in België.">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/icoon.png">
+  <link rel="stylesheet" href="assets/style.css?v=4fa1e959">
+  <!-- Google tag (gtag.js): wordt pas geladen na toestemming (zie assets/toestemming.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'AW-5493752474');
+    window.laadGoogleAds = function () {
+      if (window.googleAdsGeladen) return;
+      window.googleAdsGeladen = true;
+      gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted' });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-5493752474';
+      document.head.appendChild(s);
+    };
+    try {
+      var c = JSON.parse(localStorage.getItem('cookie-toestemming') || 'null');
+      if (c && c.keuze === 'aanvaard' && Date.now() - c.datum < 182 * 864e5) window.laadGoogleAds();
+    } catch (e) {}
+  </script>
+  <script src="assets/toestemming.js?v=4fa1e959" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
+  <header class="site">
+    <div class="inner">
+      <a class="logo" href="index.html"><img src="assets/logo.png" alt="ProDeoAdvocaat.com — home" width="1110" height="167"></a>
+      <nav aria-label="Hoofdnavigatie">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="strafrecht.html">Strafrecht en verkeer</a></li>
+        <li><a href="aanvraag.html">Hulp aanvragen</a></li>
+        <li><a href="advocaten.html">Pro-Deoadvocaten</a></li>
+        <li><a href="voorwaarden.html" aria-current="page">Voorwaarden</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="wie-zijn-wij.html">Wie zijn wij?</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="inhoud">
+
+    <h1>Wie heeft recht op juridische bijstand?</h1>
+
+    <div class="grille">
+      <article class="carte">
+        <h2>Eerste lijn</h2>
+        <p>Toegankelijk voor <strong>iedereen</strong>, gratis en zonder inkomensvoorwaarde:
+        juridische informatie, een eerste advies, doorverwijzing.</p>
+      </article>
+      <article class="carte">
+        <h2>Tweede lijn (pro Deo)</h2>
+        <p>Toegekend op basis van het <strong>netto-inkomen van het gezin</strong> en de personen ten laste.
+        Naargelang van het bedrag is de bijstand <strong>volledig kosteloos</strong> of <strong>gedeeltelijk kosteloos</strong>
+        (er kan een beperkte bijdrage worden gevraagd).</p>
+        <p>De inkomensgrenzen worden <strong>regelmatig geïndexeerd</strong>.
+        Raadpleeg de geldende bedragen bij het BJB, op <a href="https://www.advocaat.be/nl/gratis-rechtsbijstand/tweedelijnsbijstand" rel="noopener">advocaat.be</a>
+        of op <a href="https://justice.belgium.be/nl" rel="noopener">justice.belgium.be</a>.</p>
+      </article>
+    </div>
+
+    <h2>Vermoedens van ontoereikend inkomen</h2>
+    <p>Sommige personen worden, behoudens tegenbewijs, vermoed niet over voldoende inkomen te beschikken. Dat is onder meer het geval voor:</p>
+    <ul>
+      <li>wie een leefloon of maatschappelijke steun van het OCMW ontvangt;</li>
+      <li>wie de inkomensgarantie voor ouderen (IGO) ontvangt;</li>
+      <li>wie een inkomensvervangende tegemoetkoming voor personen met een handicap ontvangt;</li>
+      <li>minderjarigen;</li>
+      <li>gedetineerden (volgens de voorziene voorwaarden);</li>
+      <li>bepaalde vreemdelingen, onder meer asielzoekers.</li>
+    </ul>
+    <p>Deze lijst is niet volledig. De wettelijke basis staat in de artikelen 508/1 en volgende van het Gerechtelijk Wetboek
+    en in het koninklijk besluit van 18 december 2003 (zoals gewijzigd). Het BJB beoordeelt elk dossier.</p>
+
+    <div class="avis">Algemene informatie, na te gaan bij het bevoegde Bureau voor Juridische Bijstand.</div>
+
+    <p><a class="btn" href="aanvraag.html">Een aanvraag indienen</a></p>
+
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p>Dit portaal geeft algemene informatie en is geen juridisch advies.
+      De juridische tweedelijnsbijstand (pro Deo) wordt uitsluitend toegekend door de Bureaus voor Juridische Bijstand (BJB) van de balies.</p>
+      <p><a href="privacy.html">Gegevensbescherming</a> ·
+        <button type="button" class="lien-cookies" data-gerer-cookies>Cookies beheren</button></p>
+    </div>
+  </footer>
+</body>
+</html>

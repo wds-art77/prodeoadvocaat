@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aanvraag juridische bijstand — ProDeoAdvocaat.com</title>
+  <meta name="description" content="Aanvraagformulier voor een pro-Deoadvocaat in strafrecht en verkeersrecht.">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/icoon.png">
+  <link rel="stylesheet" href="assets/style.css?v=4fa1e959">
+  <!-- Google tag (gtag.js): wordt pas geladen na toestemming (zie assets/toestemming.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'AW-5493752474');
+    window.laadGoogleAds = function () {
+      if (window.googleAdsGeladen) return;
+      window.googleAdsGeladen = true;
+      gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted' });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-5493752474';
+      document.head.appendChild(s);
+    };
+    try {
+      var c = JSON.parse(localStorage.getItem('cookie-toestemming') || 'null');
+      if (c && c.keuze === 'aanvaard' && Date.now() - c.datum < 182 * 864e5) window.laadGoogleAds();
+    } catch (e) {}
+  </script>
+  <script src="assets/toestemming.js?v=4fa1e959" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
+  <header class="site">
+    <div class="inner">
+      <a class="logo" href="index.html"><img src="assets/logo.png" alt="ProDeoAdvocaat.com — home" width="1110" height="167"></a>
+      <nav aria-label="Hoofdnavigatie">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="strafrecht.html">Strafrecht en verkeer</a></li>
+        <li><a href="aanvraag.html" aria-current="page">Hulp aanvragen</a></li>
+        <li><a href="advocaten.html">Pro-Deoadvocaten</a></li>
+        <li><a href="voorwaarden.html">Voorwaarden</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="wie-zijn-wij.html">Wie zijn wij?</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="inhoud">
+
+    <h1>Aanvraag juridische bijstand</h1>
+    <p class="lead">Alleen voor <strong>strafzaken en verkeerszaken</strong>. Beschrijf uw situatie
+    en stuur ons uw aanvraag: wij onderzoeken ze en nemen opnieuw contact met u op om u door te verwijzen.</p>
+
+    <div class="alerte">
+      <strong>Bent u aangehouden of van uw vrijheid beroofd?</strong> Dit formulier wordt niet in realtime behandeld.
+      Vraag de politie onmiddellijk om een advocaat te raadplegen vóór uw verhoor: dat is uw recht.
+    </div>
+
+    <div class="avis">
+      Dit formulier <strong>vervangt niet</strong> de officiële aanvraag tot aanstelling van een pro-Deoadvocaat,
+      die wordt behandeld door het <a href="advocaten.html">Bureau voor Juridische Bijstand</a> van uw arrondissement.
+      Dit portaal is <strong>onafhankelijk van de Bureaus voor Juridische Bijstand</strong>: het stelt ons in staat uw situatie te onderzoeken
+      en u door te verwijzen.
+      De velden met een <span style="color:var(--erreur)">*</span> zijn verplicht.
+    </div>
+
+    <form id="demande" action="https://api.simplyforms.app/v1/forms/DfLleUESKEWer8R78UnpyQ" method="POST" enctype="multipart/form-data" novalidate>
+      <input type="hidden" name="subject" id="sujet" value="Aanvraag juridische bijstand — ProDeoAdvocaat.com">
+      <fieldset>
+        <legend>Uw contactgegevens</legend>
+        <div class="deux">
+          <div class="champ"><label for="nom">Naam <span class="req">*</span></label>
+            <input type="text" id="nom" name="Naam" autocomplete="family-name"><div class="erreur-champ" id="err-nom"></div></div>
+          <div class="champ"><label for="prenom">Voornaam <span class="req">*</span></label>
+            <input type="text" id="prenom" name="Voornaam" autocomplete="given-name"><div class="erreur-champ" id="err-prenom"></div></div>
+          <div class="champ"><label for="naissance">Geboortedatum</label>
+            <input type="text" id="naissance" name="Geboortedatum" class="date" inputmode="numeric" maxlength="10" placeholder="dd/mm/jjjj" autocomplete="bday" aria-describedby="err-naissance">
+            <div class="erreur-champ" id="err-naissance"></div></div>
+          <div class="champ"><label for="email">E-mail <span class="req">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email"><div class="erreur-champ" id="err-email"></div></div>
+          <div class="champ"><label for="telephone">Telefoon <span class="req">*</span></label>
+            <input type="tel" id="telephone" name="Telefoon" autocomplete="tel"><div class="erreur-champ" id="err-telephone"></div></div>
+        </div>
+        <div class="champ"><label for="adresse">Adres (straat en nummer)</label>
+          <input type="text" id="adresse" name="Adres" autocomplete="street-address"></div>
+        <div class="champ"><label for="commune">Postcode en gemeente <span class="req">*</span></label>
+          <input type="text" id="commune" name="Postcode en gemeente" autocomplete="postal-code">
+          <div class="aide">Zo kan het bevoegde Bureau voor Juridische Bijstand worden bepaald.</div>
+          <div class="erreur-champ" id="err-commune"></div></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Uw situatie</legend>
+        <div class="champ"><label for="situation">Inkomenssituatie <span class="req">*</span></label>
+          <select id="situation" name="Inkomenssituatie">
+            <option value="">— Kiezen —</option>
+              <option value="Leefloon of steun van het OCMW">Leefloon of steun van het OCMW</option>
+              <option value="Inkomensgarantie voor ouderen (IGO)">Inkomensgarantie voor ouderen (IGO)</option>
+              <option value="Inkomensvervangende tegemoetkoming (handicap)">Inkomensvervangende tegemoetkoming (handicap)</option>
+              <option value="Werkloosheidsuitkering / ziekenfonds">Werkloosheidsuitkering / ziekenfonds</option>
+              <option value="Loon / bescheiden beroepsinkomen">Loon / bescheiden beroepsinkomen</option>
+              <option value="Ik ben minderjarig">Ik ben minderjarig</option>
+              <option value="Ik ben gedetineerd">Ik ben gedetineerd</option>
+              <option value="Asielzoeker / verblijfsprocedure">Asielzoeker / verblijfsprocedure</option>
+              <option value="Andere situatie">Andere situatie</option>
+          </select>
+          <div class="aide">Sommige situaties geven een vermoeden van recht op kosteloze bijstand. Het BJB controleert de bewijsstukken.</div>
+          <div class="erreur-champ" id="err-situation"></div></div>
+        <div class="champ"><label for="charges">Aantal personen ten laste</label>
+          <input type="text" id="charges" name="Personen ten laste" inputmode="numeric"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Uw dossier</legend>
+        <div class="champ"><label for="domaine">Type dossier <span class="req">*</span></label>
+          <select id="domaine" name="Type dossier">
+            <option value="">— Kiezen —</option>
+              <option value="Verhoor door de politie (Salduz-recht)">Verhoor door de politie (Salduz-recht)</option>
+              <option value="Onderzoeksrechter (inverdenkingstelling, aanhoudingsbevel, raadkamer)">Onderzoeksrechter (inverdenkingstelling, aanhoudingsbevel, raadkamer)</option>
+              <option value="Kamer van inbeschuldigingstelling">Kamer van inbeschuldigingstelling</option>
+              <option value="Correctionele rechtbank">Correctionele rechtbank</option>
+              <option value="Hoger beroep in strafzaken (hof van beroep)">Hoger beroep in strafzaken (hof van beroep)</option>
+              <option value="Hof van assisen">Hof van assisen</option>
+              <option value="Politierechtbank (verkeer)">Politierechtbank (verkeer)</option>
+              <option value="Strafuitvoeringsrechtbank">Strafuitvoeringsrechtbank</option>
+              <option value="Jeugdrechtbank (minderjarige vervolgd voor een jeugddelict)">Jeugdrechtbank (minderjarige vervolgd voor een jeugddelict)</option>
+              <option value="Slachtoffer van een misdrijf of van een verkeersongeval">Slachtoffer van een misdrijf of van een verkeersongeval</option>
+              <option value="Andere materie (niet strafrechtelijk)">Andere materie (niet strafrechtelijk)</option>
+          </select><div class="erreur-champ" id="err-domaine"></div>
+          <div class="alerte" id="hors-perimetre" hidden>
+            <strong>Dit portaal behandelt alleen strafzaken en verkeerszaken.</strong>
+            Voor een andere materie wendt u zich rechtstreeks tot het <a href="advocaten.html">Bureau voor Juridische Bijstand</a>
+            van uw arrondissement, dat u een pro-Deoadvocaat kan toewijzen.
+          </div></div>
+        <div class="champ"><label for="qualite">U bent <span class="req">*</span></label>
+          <select id="qualite" name="Hoedanigheid">
+            <option value="">— Kiezen —</option>
+              <option value="Verdachte / uitgenodigd voor een verhoor">Verdachte / uitgenodigd voor een verhoor</option>
+              <option value="In verdenking gesteld">In verdenking gesteld</option>
+              <option value="Beklaagde of beschuldigde (gedagvaard voor een rechtbank)">Beklaagde of beschuldigde (gedagvaard voor een rechtbank)</option>
+              <option value="Veroordeelde">Veroordeelde</option>
+              <option value="Slachtoffer / burgerlijke partij">Slachtoffer / burgerlijke partij</option>
+              <option value="Ouder of naaste van de betrokken persoon">Ouder of naaste van de betrokken persoon</option>
+              <option value="Andere / ik weet het niet">Andere / ik weet het niet</option>
+          </select><div class="erreur-champ" id="err-qualite"></div></div>
+        <div class="deux">
+          <div class="champ"><label for="juridiction">Betrokken rechtbank of politiedienst</label>
+            <input type="text" id="juridiction" name="Rechtbank / politie" placeholder="bv. correctionele rechtbank Brussel"></div>
+          <div class="champ"><label for="reference">Notitienummer of nummer van het proces-verbaal (indien gekend)</label>
+            <input type="text" id="reference" name="Referentie (notitienummer / pv)"></div>
+          <div class="champ"><label for="echeance">Datum van de zitting, het verhoor of de oproeping</label>
+            <input type="text" id="echeance" name="Zitting of termijn" class="date" inputmode="numeric" maxlength="10" placeholder="dd/mm/jjjj" aria-describedby="err-echeance">
+            <div class="erreur-champ" id="err-echeance"></div></div>
+          <div class="champ"><label for="adverse">Andere partij (slachtoffer, beklaagde, verzekeraar… indien gekend)</label>
+            <input type="text" id="adverse" name="Andere partij"></div>
+        </div>
+        <div class="champ choix"><label><input type="checkbox" id="detenu" name="Persoon in detentie" value="JA"> De betrokken persoon is momenteel gedetineerd</label></div>
+        <div class="champ choix"><label><input type="checkbox" id="urgent" name="Dringend" value="JA"> Mijn aanvraag is dringend (zitting, verhoor of termijn binnen 15 dagen)</label></div>
+        <div class="champ"><label for="description">Beschrijf kort de feiten en de procedure <span class="req">*</span></label>
+          <textarea id="description" name="Beschrijving" maxlength="1500"></textarea>
+          <div class="aide">Maximaal 1500 tekens. Vermeld geen rijksregisternummer en geen gedetailleerde medische gegevens.</div>
+          <div class="erreur-champ" id="err-description"></div></div>
+        <div class="champ"><label for="piece">Een document toevoegen (facultatief) — uitnodiging, dagvaarding, vonnis…</label>
+          <input type="file" id="piece" name="attachment" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,image/jpeg,image/png" aria-describedby="aide-piece err-piece">
+          <div class="aide" id="aide-piece">Eén bestand: pdf, Word (.doc, .docx) of foto (JPG, PNG), maximaal 1&nbsp;MB.
+          Te zware foto's worden automatisch verkleind. Voeg meerdere bladzijden samen in één pdf.</div>
+          <div class="erreur-champ" id="err-piece"></div></div>
+      </fieldset>
+
+      <section class="avis" aria-labelledby="titre-avant-envoi">
+        <h2 id="titre-avant-envoi" style="margin-top:0;font-size:1.15rem">Belangrijk — te lezen vóór verzending</h2>
+        <ul>
+          <li><strong>Onafhankelijk portaal.</strong> ProDeoAdvocaat.com is onafhankelijk van de Bureaus voor Juridische Bijstand (BJB)
+            en van de balies. Alleen het BJB van uw arrondissement kan de juridische tweedelijnsbijstand (pro Deo) toekennen.</li>
+          <li><strong>Doorgifte aan een partneradvocaat.</strong> Uw aanvraag, en het eventueel toegevoegde document,
+            kan worden doorgegeven aan een partneradvocaat om na te gaan of die uw dossier kan behandelen.</li>
+          <li><strong>Geen garantie.</strong> Die doorgifte waarborgt niet dat een advocaat uw dossier aanvaardt,
+            en evenmin dat de pro-Deobijstand wordt toegekend: daarover beslist alleen het BJB.</li>
+          <li><strong>Vrije keuze van uw advocaat.</strong> U blijft volledig vrij om uw advocaat te kiezen,
+            ook een andere advocaat dan degene die u zou worden voorgesteld.</li>
+        </ul>
+      </section>
+
+      <div class="champ choix"><label><input type="checkbox" id="information" name="Voorafgaande informatie gelezen" value="Ja">
+        <span>Ik heb de bovenstaande informatie gelezen en begrepen. <span class="req">*</span></span></label>
+        <div class="erreur-champ" id="err-information"></div></div>
+
+      <div class="champ choix"><label><input type="checkbox" id="consentement" name="Toestemming AVG" value="Ja">
+        <span>Ik ga ermee akkoord dat de doorgestuurde informatie wordt gebruikt om mijn aanvraag te behandelen
+        en, in voorkomend geval, wordt meegedeeld aan een partneradvocaat, overeenkomstig het <a href="privacy.html">privacybeleid</a>. <span class="req">*</span></span></label>
+        <div class="erreur-champ" id="err-consentement"></div></div>
+
+      <button type="submit" class="btn" id="envoyer">Mijn aanvraag verzenden</button>
+      <p class="erreur-champ" id="erreur-envoi" role="alert"></p>
+    </form>
+
+    <section id="resultat" class="carte" hidden aria-live="polite"></section>
+
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p>Dit portaal geeft algemene informatie en is geen juridisch advies.
+      De juridische tweedelijnsbijstand (pro Deo) wordt uitsluitend toegekend door de Bureaus voor Juridische Bijstand (BJB) van de balies.</p>
+      <p><a href="privacy.html">Gegevensbescherming</a> ·
+        <button type="button" class="lien-cookies" data-gerer-cookies>Cookies beheren</button></p>
+    </div>
+  </footer>
+  <script src="assets/formulier.js?v=4fa1e959"></script>
+</body>
+</html>

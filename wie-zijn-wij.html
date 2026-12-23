@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wie zijn wij? — ProDeoAdvocaat.com</title>
+  <meta name="description" content="ProDeoAdvocaat.com, onafhankelijk informatie- en doorverwijsportaal over de juridische bijstand in België.">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/icoon.png">
+  <link rel="stylesheet" href="assets/style.css?v=4fa1e959">
+  <!-- Google tag (gtag.js): wordt pas geladen na toestemming (zie assets/toestemming.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'AW-5493752474');
+    window.laadGoogleAds = function () {
+      if (window.googleAdsGeladen) return;
+      window.googleAdsGeladen = true;
+      gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted' });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-5493752474';
+      document.head.appendChild(s);
+    };
+    try {
+      var c = JSON.parse(localStorage.getItem('cookie-toestemming') || 'null');
+      if (c && c.keuze === 'aanvaard' && Date.now() - c.datum < 182 * 864e5) window.laadGoogleAds();
+    } catch (e) {}
+  </script>
+  <script src="assets/toestemming.js?v=4fa1e959" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
+  <header class="site">
+    <div class="inner">
+      <a class="logo" href="index.html"><img src="assets/logo.png" alt="ProDeoAdvocaat.com — home" width="1110" height="167"></a>
+      <nav aria-label="Hoofdnavigatie">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="strafrecht.html">Strafrecht en verkeer</a></li>
+        <li><a href="aanvraag.html">Hulp aanvragen</a></li>
+        <li><a href="advocaten.html">Pro-Deoadvocaten</a></li>
+        <li><a href="voorwaarden.html">Voorwaarden</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="wie-zijn-wij.html" aria-current="page">Wie zijn wij?</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="inhoud">
+
+    <h1>Wie zijn wij?</h1>
+    <p class="lead">ProDeoAdvocaat.com is een onafhankelijk informatie- en doorverwijsportaal, opgericht en beheerd door Florence.</p>
+    <p><strong>Het portaal is uitsluitend gewijd aan strafrecht en verkeersrecht</strong>: verhoren door de politie,
+    gerechtelijk onderzoek, correctionele rechtbank, hoger beroep, politierechtbank, strafuitvoering, minderjarigen en slachtoffers.</p>
+    <p>Deze site heeft als enig doel de toegang tot de juridische bijstand te vergemakkelijken voor wie die nodig heeft.
+    Hij streeft naar een justitie dicht bij de burger: de stappen eenvoudig uitleggen, helpen een duidelijke aanvraag voor te bereiden
+    en doorverwijzen naar de juiste contactpersonen.</p>
+
+    <div class="grille">
+      <article class="carte">
+        <h2>Wat wij doen</h2>
+        <ul>
+          <li>Praktische en actuele informatie geven over de juridische eerstelijns- en tweedelijnsbijstand (pro Deo) in België.</li>
+          <li>De mogelijkheid bieden om via een <a href="aanvraag.html">eenvoudig formulier</a> een aanvraag tot doorverwijzing voor te bereiden en door te sturen.</li>
+          <li>In voorkomend geval doorverwijzen naar een partneradvocaat voor een eerste onderzoek van de situatie.</li>
+        </ul>
+      </article>
+      <article class="carte">
+        <h2>Wat wij niet doen</h2>
+        <ul>
+          <li>Wij zijn geen Bureau voor Juridische Bijstand (BJB).</li>
+          <li>Wij kennen de pro-Deobijstand niet toe (alleen het <a href="advocaten.html">BJB van uw arrondissement</a> kan dat).</li>
+          <li>Wij waarborgen niet dat een advocaat wordt aangesteld, en evenmin dat de volledig of gedeeltelijk kosteloze bijstand wordt toegekend.</li>
+        </ul>
+      </article>
+    </div>
+
+    <p style="margin-top:1.5rem">ProDeoAdvocaat.com is een burgerinitiatief, onafhankelijk van de balies en van de Bureaus voor Juridische Bijstand.
+    Het is opgezet om de stappen toegankelijker te maken en, op zijn schaal, bij te dragen tot een justitie die dichter bij de burger staat.</p>
+
+    <div class="avis">Voor elke vraag over de werking van de site:
+      <a href="mailto:contact@avocatprodeo.com">contact@avocatprodeo.com</a></div>
+
+  </main>
+  <footer class="site">
+    <div class="inner">
+      <p>Dit portaal geeft algemene informatie en is geen juridisch advies.
+      De juridische tweedelijnsbijstand (pro Deo) wordt uitsluitend toegekend door de Bureaus voor Juridische Bijstand (BJB) van de balies.</p>
+      <p><a href="privacy.html">Gegevensbescherming</a> ·
+        <button type="button" class="lien-cookies" data-gerer-cookies>Cookies beheren</button></p>
+    </div>
+  </footer>
+</body>
+</html>
